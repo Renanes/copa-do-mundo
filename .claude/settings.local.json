@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(cp /tmp/test-logic.mjs ./_test-logic.mjs)",
+      "Bash(node ./_test-logic.mjs)",
+      "Bash(rm -f ./_test-logic.mjs)",
+      "Bash(npm run *)",
+      "Bash(netstat -ano)",
+      "PowerShell(Stop-Process *)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft/Edge/Application/**)",
+      "Read(//c/Program Files/Google/Chrome/Application/**)",
+      "Bash(node .verify-focus.mjs)",
+      "Bash(node .verify-esc.mjs)",
+      "Bash(node .verify-format.mjs)",
+      "Bash(node .verify-sched.mjs)",
+      "Bash(node .verify-fixtures.mjs)",
+      "Bash(node .verify-reorder.mjs)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git rm *)",
+      "Bash(git commit -q -m ' *)"
+    ]
+  }
+}
